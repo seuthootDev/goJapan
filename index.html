@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>히라가나 소리 퀴즈</title>
+    <title>가나 소리 퀴즈</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -19,11 +19,27 @@
     <main class="quiz-shell">
       <header class="quiz-header">
         <p class="badge" id="roundLabel">ROUND 1</p>
-        <h1>히라가나 소리 퀴즈</h1>
+        <h1>가나 소리 퀴즈</h1>
         <p class="subtitle">문자를 보고 한국어 발음을 직접 입력하세요</p>
       </header>
 
+      <section class="quiz-card" id="startCard">
+        <div class="question-box">
+          <p class="question-label">어떤 문자로 시작할까요?</p>
+          <p class="hiragana" aria-hidden="true">あ / ア</p>
+        </div>
+        <div class="mode-row" role="group" aria-label="문자 모드 선택">
+          <button type="button" class="mode-button" data-start-kana-mode="hiragana">히라가나로 시작</button>
+          <button type="button" class="mode-button" data-start-kana-mode="katakana">가타카나로 시작</button>
+        </div>
+      </section>
+
       <section class="quiz-card" id="quizCard">
+        <div class="mode-row" role="group" aria-label="문자 모드 선택">
+          <button type="button" class="mode-button" data-kana-mode="hiragana">히라가나</button>
+          <button type="button" class="mode-button" data-kana-mode="katakana">가타카나</button>
+        </div>
+
         <div class="progress-wrap">
           <p id="progressText">문제 1 / 46</p>
           <div class="progress-track">
